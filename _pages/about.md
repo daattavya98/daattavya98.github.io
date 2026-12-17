@@ -19,7 +19,7 @@ announcements:
 
 ---
 
-I am currently in the final year of a PhD in AI for Mathematical Discovery at the Computer Lab in Cambridge. 
+Hi! I'm Tav, thanks for checking out my page. I am currently in the final year of a PhD in AI for Mathematical Discovery at the Computer Lab in Cambridge. 
 <!-- I am supervised by <a href='https://www.queens.cam.ac.uk/team/dr-challenger-mishra/'> Dr. Challenger Mishra</a>.   -->
 
 My primary research interests can be broadly summarized through the following question: **What is the nature of mathematical discovery and what role can AI play in this process?** 
